@@ -1,0 +1,13 @@
+{
+  "name": "tasks-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "csv-parse": "^5.5.6"
+  }
+}
